@@ -1,5 +1,9 @@
 # Patch engine — CLI / core wiring
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `require("./src/patch")`.
+
 This subsystem is the **engine**; it ships as new files under `src/patch/` and
 touches no existing file. Wiring it into the running agent is a small, additive
 change owned by whoever integrates (kept here so the merge stays conflict-free).

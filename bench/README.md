@@ -17,7 +17,8 @@ Measures the input tokens Nexus adds per turn over a bare `engine -p "<task>"`
 call, using the repo's real modules (`context`, `prompt-engine`, `costsave`,
 `knowledge-graph`). Writes `bench/results/nx101-overhead.json`.
 
-Result against this repo (12k LOC target), avg over 8 tasks:
+Result against this repo when it had ~12k lines, avg over 8 tasks (it is larger
+now: a rerun on 2026-12-26 gave 5,260 full and 165 lean over 10 tasks):
 
 | path | avg input tokens | multiple of bare |
 |------|-----------------:|-----------------:|
@@ -106,5 +107,5 @@ provided (credentials: an authed `claude`/`gemini`/`codex` CLI, or
 ## Provenance / contamination (NX-110)
 
 `bench/tasks.js` tags each task `synthetic` (written here, never published) or
-`repo-local` (references this private repo). A task of unknown contamination status
+`repo-local` (references this repo). A task of unknown contamination status
 is excluded from any live correctness run.

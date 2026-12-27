@@ -90,7 +90,7 @@ node --test test/lsp/
 ## Honest limitations (what needs a real server)
 
 - **No bundled language servers.** This is a *client*. Real diagnostics /
-  definitions / rename require the matching server on `PATH` (`nexus lsp info`
+  definitions / rename require the matching server on `PATH` (`node src/lsp/cli.js info`
   shows which are present). With none installed the API is fully usable but every
   feature returns `{ available: false, ... }`.
 - **Character encoding.** Positions use UTF-16 code units per the LSP spec; the

@@ -71,8 +71,8 @@ if (first) console.log(testintel.suggestSkeleton(first).code);
 
 ## CLI
 
-`node src/testintel/cli.js <command>` (wired as `nexus test <command>` — see
-INTEGRATION.md). Every command supports `--json`.
+`node src/testintel/cli.js <command>` (a `nexus test <command>`
+is proposed in INTEGRATION.md, not built). Every command supports `--json`.
 
 ```
 detect   [dir]                                 detect runner(s)

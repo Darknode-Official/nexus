@@ -1,5 +1,9 @@
 # Nexus LSP — integration notes for the Nexus core
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/lsp/cli.js`.
+
 This subsystem is **self-contained** under `src/lsp/` and touches **no existing
 file** (conflict-free merge). The wiring below must be added by the Nexus core
 maintainer in the existing files listed per change. Nothing runs automatically.

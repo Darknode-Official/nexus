@@ -1,5 +1,9 @@
 # Repo Map — Integration notes for the main Nexus agent
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/repomap/cli.js`.
+
 This subsystem is **self-contained** under `src/repomap/` and `test/repomap/`. It
 adds **no** third-party dependencies and modifies **no** existing file. Nothing
 below is wired yet — these are the suggested, conflict-free hooks for the main
