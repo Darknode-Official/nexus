@@ -73,7 +73,7 @@ node src/retrieval/cli.js "<query>" [dir] [options]
   --bench        cold vs. warm (cached) index timing
 ```
 
-Intended Nexus surface: `nexus retrieve "<query>" --budget N`.
+A `nexus retrieve "<query>" --budget N` command is proposed, not built.
 
 ## API
 

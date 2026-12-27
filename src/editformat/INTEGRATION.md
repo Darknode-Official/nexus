@@ -1,5 +1,9 @@
 # Integration notes -- `src/editformat`
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/editformat/cli.js`.
+
 This subsystem adds only new files under `src/editformat/` and `test/editformat/`.
 It modifies nothing existing. The items below are the wiring another owner needs to
 perform in files this worktree intentionally did not touch (to keep the merge

@@ -10,7 +10,7 @@ Zero third-party dependencies — Node.js stdlib only. CommonJS, `node >= 18`.
 > and budget controls are built by a separate subsystem. See `INTEGRATION.md`.
 
 ```js
-const patch = require("./src/patch"); // or require("nexus").patch once wired
+const patch = require("./src/patch"); // or require("nexus").patch
 ```
 
 ## Modules

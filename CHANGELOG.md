@@ -1,5 +1,33 @@
 # Changelog
 
+## Unreleased (after 2.2.0)
+
+October 2026:
+- Twelve subsystems under `src/`: tokensave, codegraph, sectools, perf, patch, lsp,
+  retrieval, refactor, testintel, repomap, editformat and shellplan. All are exported
+  from `index.js` and covered by `npm test`.
+- Terminal design system in `src/ui/`, with an environment matrix and committed
+  render evidence.
+- Hard budget limits, command allowlist with a destructive-action gate, loop
+  detection, cost ledger, interruption states and local-model preflight.
+- Autocorrect module: an optional prompt cleanup that spends no tokens.
+- Measurement harnesses in `bench/` and a claim audit in `CLAIMS.md`; the flat cost
+  saver figure was withdrawn.
+- Exact list prices per model.
+
+September 2026:
+- Darknode AI as a local engine. The Codex parser no longer counts cached input
+  tokens twice.
+
+## 2.2.0 — 2026-09-07
+- Security knowledge base, threat modeler, vulnerability scanner, attack planner,
+  CTF assistant, report generator and compliance modules.
+- Learning engine and the Darknode AI layer.
+
+## 2.1.0 — 2026-09-07
+- Project pipelines, NXP (Nexus Extension Protocol), 3D modeler, thought stream,
+  ghost agents and time travel.
+
 ## 2.0.0 — The Agentic Platform Release
 
 ### Revolutionary Systems

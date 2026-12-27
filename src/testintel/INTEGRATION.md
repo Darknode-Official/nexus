@@ -1,5 +1,9 @@
 # Test Intelligence — Integration notes for the main Nexus agent
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/testintel/cli.js`.
+
 This subsystem is **self-contained** under `src/testintel/` and `test/testintel/`. It
 adds no third-party dependency and modifies no existing file. Nothing here is wired yet —
 these are the suggested, conflict-free hooks. The single documented entrypoint is

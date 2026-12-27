@@ -1,5 +1,9 @@
 # Code Graph — Integration notes for the main Nexus agent
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/codegraph/cli.js`.
+
 This subsystem is **self-contained** under `src/codegraph/` and `test/codegraph/`.
 It creates no new third-party dependencies and modifies no existing file. The main
 agent decides how (and whether) to wire it into the public API and the CLI. Nothing

@@ -1,5 +1,9 @@
 # Integrating Shellplan into Nexus
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/shellplan/cli.js`.
+
 This subsystem lives entirely under `src/shellplan/` and `test/shellplan/` and adds
 **no** third-party dependencies. Nothing outside that scope was modified, so it merges
 cleanly. The edits below are all **additive** — nothing changes existing behavior until

@@ -39,7 +39,7 @@ repomap.repomapFromSources({ "a.js": "export function f(){}" }, { budget: 500 })
 ## CLI
 
 ```
-node src/repomap/cli.js [dir] [options]      # surfaced as `nexus repomap`
+node src/repomap/cli.js [dir] [options]
 
   --budget N         token budget (default 2048)
   --focus <f>        bias toward a file/symbol (repeatable or comma-list)

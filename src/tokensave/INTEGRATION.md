@@ -1,5 +1,9 @@
 # Token-Saving Engine — Integration notes
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `require("./src/tokensave")`.
+
 This subsystem is self-contained under `src/tokensave/` and `test/tokensave/`. It
 adds **no** changes to existing files, to guarantee a conflict-free merge. The
 small wiring below is for the main agent to apply at merge time.

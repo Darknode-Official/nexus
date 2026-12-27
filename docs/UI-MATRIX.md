@@ -82,7 +82,7 @@ this environment.**
 ## How to reproduce
 
 ```
-npm test            # 157 tests incl. the UI invariants
+npm test            # the full suite, incl. the UI invariants
 npm run evidence    # regenerate docs/ui-evidence/*
 cat docs/ui-evidence/truecolor-dark-100.ansi   # view in a real terminal
 NO_COLOR=1 cat docs/ui-evidence/none-dark-80.txt

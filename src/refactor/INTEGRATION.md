@@ -1,5 +1,9 @@
 # Refactor — wiring requests
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/refactor/cli.js`.
+
 This subsystem ships as new files under `src/refactor/` and `test/refactor/` and
 touches **no existing file**. Everything below is an additive change owned by whoever
 integrates (kept here so the merge stays conflict-free). It depends on two wave-1

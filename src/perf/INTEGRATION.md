@@ -1,5 +1,9 @@
 # Integrating the Perf Runtime into Nexus
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `require("./src/perf")`.
+
 This subsystem lives entirely under `src/perf/` and adds **no** third-party dependencies.
 Nothing outside `src/perf/` and `test/perf/` was modified, so it merges cleanly. To make it
 reachable from the engine and the `darknode nexus` CLI, apply the small edits below. Each is

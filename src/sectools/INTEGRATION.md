@@ -1,5 +1,9 @@
 # sectools — integration notes for the Nexus core
 
+> **Status:** the `index.js` export and the `npm test` entry described below are in place.
+> The CLI commands are proposals: no released `nexus` command has them. Use
+> `node src/sectools/audit.js`.
+
 This subsystem is **self-contained** under `src/sectools/` and touches **no existing
 file**. To merge conflict-free, the wiring below must be added by the Nexus core
 maintainer in existing files (listed per change). Nothing here runs automatically;

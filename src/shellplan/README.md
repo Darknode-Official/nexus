@@ -85,7 +85,7 @@ node src/shellplan/cli.js plan    "cd src && touch f"
 node src/shellplan/cli.js check   "rm -rf node_modules" --root "$PWD" --allow rm --allow-destructive
 ```
 
-Wired into Nexus this reads as `nexus shell <explain|risk|files|plan|parse|check> "<cmd>"`.
+Commands: `explain`, `risk`, `files`, `plan`, `parse` and `check`. A `nexus shell` command is proposed, not built.
 See `INTEGRATION.md`.
 
 ## Honest parser limits

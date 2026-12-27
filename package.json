@@ -1,7 +1,7 @@
 {
   "name": "nexus",
   "version": "2.2.0",
-  "description": "The most complete open-source AI coding agent engine — multi-engine, multi-agent, adaptive learning, research-backed prompt optimization, full MCP integration.",
+  "description": "Source-available AI coding agent engine library: multi-engine, multi-agent, adaptive learning, prompt optimization and an MCP client.",
   "license": "SEE LICENSE IN LICENSE",
   "main": "index.js",
   "author": "Darknode-Official",
